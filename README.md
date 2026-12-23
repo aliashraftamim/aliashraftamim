@@ -199,6 +199,6 @@ Moto Heart &nbsp;·&nbsp; Navigi &nbsp;·&nbsp; Ship Cheaper &nbsp;·&nbsp; Real
 
 <br/>
 
-`aliashraftamim@gmail.com` · `+880 1323521082` · Narayanganj, Dhaka 🇧🇩
+`aliashraftamim@gmail.com` · Narayanganj, Dhaka 🇧🇩
 
 </div>
