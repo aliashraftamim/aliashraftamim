@@ -27,7 +27,7 @@ const ali = {
   owns:       "full backend lifecycle: arch → DB → infra → deployment → done",
   infra:      ["AWS EC2 / VPC / S3", "DigitalOcean", "Nginx", "Docker"],
   integrates: ["Stripe", "Mollie", "Firebase FCM", "OAuth 2.0", "WebSocket"],
-  learning:   ["Go / GORM", "System Design", "Distributed Systems"],
+  learning:   ["Python AI/ML", "System Design", "Software Architecture"],
   origin:     "Self-taught. No CS degree. Never slowed me down.",
 };
 ```
@@ -195,7 +195,7 @@ Moto Heart &nbsp;·&nbsp; Navigi &nbsp;·&nbsp; Ship Cheaper &nbsp;·&nbsp; Real
 
 <div align="center">
 
-*Currently going deep on Go, system design, and distributed architecture.*
+*Currently going deep on Python AI/ML, system design, and software architecture.*
 
 <br/>
 
