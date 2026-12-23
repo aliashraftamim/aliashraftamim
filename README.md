@@ -187,9 +187,9 @@ Moto Heart &nbsp;·&nbsp; Navigi &nbsp;·&nbsp; Ship Cheaper &nbsp;·&nbsp; Real
 
 | | |
 |--|--|
-| 🖥️ | [**How to Securely Host Your Backend on a VM — Nginx, Domain & SSL**](https://ali-ashraf.vercel.app/blog/hosting-backend-on-vm-nginx-domain-ssl) |
+| 🖥️ | [**How to Securely Host Your Backend on a VM — Nginx, Domain & SSL**](https://aliashraftamim.com/blog/hosting-backend-on-vm-nginx-domain-ssl) |
 | 🤖 | [**How to Stay Relevant and Level Up Your Career in the Age of AI**](https://aliashraftamim.com/blog/career-in-the-age-of-ai) |
-| 🧩 | [**How to Think Through a Big Project Before Writing a Single Line of Code**](https://ali-ashraf.vercel.app/blog/how-to-think-before-you-build) |
+| 🧩 | [**How to Think Through a Big Project Before Writing a Single Line of Code**](https://aliashraftamim.com/blog/how-to-think-before-you-build) |
 
 ---
 
