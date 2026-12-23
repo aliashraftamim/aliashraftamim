@@ -2,11 +2,11 @@
 
 ![Ali Ashraf — Backend Engineer](https://res.cloudinary.com/dzxpt17os/image/upload/q_auto/f_auto/v1776005459/github-cover_jc4wze.jpg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Backend+Engineer+%40+SparkTech+Agency;12%2B+Production+Apps+%E2%80%94+App+Store+%26+Google+Play;NestJS+%7C+Node.js+%7C+AWS+%7C+DigitalOcean;Self-Taught+%7C+No+CS+Degree+%7C+Ships+Real+Systems)](https://ali-ashraf.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Backend+Engineer+%40+SparkTech+Agency;12%2B+Production+Backends+%E2%80%94+5+Apps+Live;NestJS+%7C+Node.js+%7C+AWS+%7C+DigitalOcean;Self-Taught+%7C+No+CS+Degree+%7C+Ships+Real+Systems)](https://aliashraftamim.com)
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ali-ashraf.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://aliashraftamim.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-ashraf-tamim/)
 [![Resume](https://img.shields.io/badge/Resume-FF6B35?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1XLcv3PnCZVjhLSkAhewXNTzjZrrOo_Jq/view)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliashraftamim@gmail.com)
@@ -23,7 +23,7 @@
 const ali = {
   role:       "Backend Engineer @ SparkTech Agency (Betopia Group)",
   location:   "Narayanganj, Dhaka, Bangladesh 🇧🇩",
-  shipped:    "12+ production apps — live on App Store & Google Play",
+  shipped:    "12+ production backends — 5 apps live on App Store & Google Play",
   owns:       "full backend lifecycle: arch → DB → infra → deployment → done",
   infra:      ["AWS EC2 / VPC / S3", "DigitalOcean", "Nginx", "Docker"],
   integrates: ["Stripe", "Mollie", "Firebase FCM", "OAuth 2.0", "WebSocket"],
@@ -40,9 +40,9 @@ const ali = {
 
 <div align="center">
 
-| 🚀 Production Apps | 🌍 Countries Deployed | ☁️ Cloud Platforms | 💳 Payment Gateways |
+| 🚀 Production Backends | 🌍 Countries Deployed | ☁️ Cloud Platforms | 💳 Payment Gateways |
 |:---:|:---:|:---:|:---:|
-| **12+** | **3+** | **AWS · DO** | **Stripe · Mollie** |
+| **12+** (5 apps live)  | **3+** | **AWS · DO** | **Stripe · Mollie** |
 
 </div>
 
@@ -127,7 +127,7 @@ Moto Heart &nbsp;·&nbsp; Navigi &nbsp;·&nbsp; Ship Cheaper &nbsp;·&nbsp; Real
 **🟢 Backend Engineer — SparkTech Agency** `Jan 2024 → Present`
 *Betopia Group · Mohakhali, Dhaka*
 
-- Architected & shipped backends for **12+ production apps** end-to-end
+- Architected & shipped backends for **12+ Production Backends** end-to-end
 - Owned all critical decisions — DB schema, architecture, cloud infra
 - Solo-configured **AWS EC2, VPC, S3 · DigitalOcean · Nginx** on every deployment
 - Built **6+ Next.js admin panels** alongside full backend development
