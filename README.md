@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-ashraf-tamim/)
 [![Resume](https://img.shields.io/badge/Resume-FF6B35?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1XLcv3PnCZVjhLSkAhewXNTzjZrrOo_Jq/view)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliashraftamim@gmail.com)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/web_ashraf)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/aliashraftamim)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/aliashraftamim/)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=aliashraftamim&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS)
