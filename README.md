@@ -34,6 +34,8 @@ const ali = {
 
 > *I don't just write code — I ship systems that go live.*
 
+🟢 **Open to remote backend & full-stack roles.**
+
 ---
 
 ## 📊 At a Glance
@@ -76,9 +78,16 @@ Job tracking system with AI career assistant. OAuth 2.0, real-time push notifica
 </td>
 </tr>
 <tr>
+  <td align="center">🛍️</td>
+  <td>
+    <strong><a href="https://aliashraftamim.com/projects/likidy">Likidy</a></strong> — iOS + Android<br/>
+    Multi-vendor marketplace for products & services with a custom coin economy, coupon engine, real-time chat and LLM content moderation. Live on both stores.<br/>
+    <code>Express</code> <code>MongoDB</code> <code>Stripe</code> <code>Firebase FCM</code> <code>DigitalOcean</code> <code>AWS S3</code>
+    
+  </td></tr><tr>
 <td align="center">🔨</td>
 <td>
-<strong>8 more apps shipped to production</strong><br/>
+<strong>Also built — more apps shipping next</strong><br/>
 Moto Heart &nbsp;·&nbsp; Navigi &nbsp;·&nbsp; Ship Cheaper &nbsp;·&nbsp; Real Muslim Talk &nbsp;·&nbsp; Bush Buddy &nbsp;·&nbsp; Pawdex &nbsp;·&nbsp; Vouched Beauty &nbsp;·&nbsp; Heart Food
 </td>
 </tr>
@@ -86,7 +95,18 @@ Moto Heart &nbsp;·&nbsp; Navigi &nbsp;·&nbsp; Ship Cheaper &nbsp;·&nbsp; Real
 
 ---
 
+## 🤖 AI in Production
+
+- **LLM content moderation** — every new Likidy listing is screened by an LLM before going live, with rule-based fallbacks
+- **Face verification & anti-impersonation** — live-capture identity anchor with 1:1 + 1:N matching (Python, face_recognition)
+- **RAG business chat** — retrieval-augmented assistant grounded in each business's own data (in development)
+- **Vision identification** — photo-based wildlife & plant ID with a dangerous-or-safe verdict (in development)
+
+
+---
+
 ## 🛠 Tech Stack
+
 
 <div align="center">
 
@@ -127,10 +147,10 @@ Moto Heart &nbsp;·&nbsp; Navigi &nbsp;·&nbsp; Ship Cheaper &nbsp;·&nbsp; Real
 **🟢 Backend Engineer — SparkTech Agency** `Jan 2024 → Present`
 *Betopia Group · Mohakhali, Dhaka*
 
-- Architected & shipped backends for **12+ Production Backends** end-to-end
+- Architected & shipped backends for **12+ production applications** (5 apps live on App Store & Google Play) end-to-end
 - Owned all critical decisions — DB schema, architecture, cloud infra
 - Solo-configured **AWS EC2, VPC, S3 · DigitalOcean · Nginx** on every deployment
-- Built **6+ Next.js admin panels** alongside full backend development
+- Built **7+ Next.js admin panels** alongside full backend development
 - Integrated **Stripe, Mollie, Firebase FCM, OAuth 2.0** and real-time WebSocket chat
 
 **⚫ Web Developer → Team Leader — SM Technology** `Nov 2023 → Jun 2024`
@@ -168,7 +188,7 @@ Moto Heart &nbsp;·&nbsp; Navigi &nbsp;·&nbsp; Ship Cheaper &nbsp;·&nbsp; Real
 | | |
 |--|--|
 | 🖥️ | [**How to Securely Host Your Backend on a VM — Nginx, Domain & SSL**](https://ali-ashraf.vercel.app/blog/hosting-backend-on-vm-nginx-domain-ssl) |
-| 🤖 | [**How to Stay Relevant and Level Up Your Career in the Age of AI**](https://ali-ashraf.vercel.app/blog/career-in-the-age-of-ai) |
+| 🤖 | [**How to Stay Relevant and Level Up Your Career in the Age of AI**](https://aliashraftamim.com/blog/career-in-the-age-of-ai) |
 | 🧩 | [**How to Think Through a Big Project Before Writing a Single Line of Code**](https://ali-ashraf.vercel.app/blog/how-to-think-before-you-build) |
 
 ---
