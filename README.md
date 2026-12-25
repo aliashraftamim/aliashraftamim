@@ -121,7 +121,7 @@ Moto Heart &nbsp;·&nbsp; Real Muslim Talk &nbsp;·&nbsp; Bush Buddy &nbsp;·&nb
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Go (basic)](https://img.shields.io/badge/Go_(basic)-00ADD8?style=flat-square&logo=go&logoColor=white)
 
 **Databases**<br/>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -209,6 +209,6 @@ Moto Heart &nbsp;·&nbsp; Real Muslim Talk &nbsp;·&nbsp; Bush Buddy &nbsp;·&nb
 
 <br/>
 
-`aliashraftamim@gmail.com` · Narayanganj, Dhaka 🇧🇩
+`aliashraftamim.dev@gmail.com` · Narayanganj, Dhaka 🇧🇩
 
 </div>
