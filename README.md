@@ -44,7 +44,7 @@ const ali = {
 
 | 🚀 Production Backends | 🌍 Countries Deployed | ☁️ Cloud Platforms | 💳 Payment Gateways |
 |:---:|:---:|:---:|:---:|
-| **14+** (6 apps + 2 websites live)  | **3+** | **AWS · DO** | **Stripe · Mollie** |
+| **14+** (6 apps + 2 websites live)  | **8** | **AWS · DO** | **Stripe · Mollie** |
 
 </div>
 
