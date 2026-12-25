@@ -2,7 +2,7 @@
 
 ![Ali Ashraf — Backend Engineer](https://res.cloudinary.com/dzxpt17os/image/upload/q_auto/f_auto/v1776005459/github-cover_jc4wze.jpg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Backend+Engineer+%40+SparkTech+Agency;12%2B+Production+Backends+%E2%80%94+5+Apps+Live;NestJS+%7C+Node.js+%7C+AWS+%7C+DigitalOcean;Self-Taught+%7C+No+CS+Degree+%7C+Ships+Real+Systems)](https://aliashraftamim.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Backend+Engineer+%40+SparkTech+Agency;14%2B+Production+Backends+%E2%80%94+6+Apps+Live;NestJS+%7C+Node.js+%7C+AWS+%7C+DigitalOcean;Self-Taught+%7C+No+CS+Degree+%7C+Ships+Real+Systems)](https://aliashraftamim.com)
 
 <br/>
 
@@ -23,7 +23,7 @@
 const ali = {
   role:       "Backend Engineer @ SparkTech Agency (Betopia Group)",
   location:   "Narayanganj, Dhaka, Bangladesh 🇧🇩",
-  shipped:    "12+ production backends — 5 apps live on App Store & Google Play",
+  shipped:    "14+ production backends — 6 apps live on App Store & Google Play, 2 live websites",
   owns:       "full backend lifecycle: arch → DB → infra → deployment → done",
   infra:      ["AWS EC2 / VPC / S3", "DigitalOcean", "Nginx", "Docker"],
   integrates: ["Stripe", "Mollie", "Firebase FCM", "OAuth 2.0", "WebSocket"],
@@ -44,7 +44,7 @@ const ali = {
 
 | 🚀 Production Backends | 🌍 Countries Deployed | ☁️ Cloud Platforms | 💳 Payment Gateways |
 |:---:|:---:|:---:|:---:|
-| **12+** (5 apps live)  | **3+** | **AWS · DO** | **Stripe · Mollie** |
+| **14+** (6 apps + 2 websites live)  | **3+** | **AWS · DO** | **Stripe · Mollie** |
 
 </div>
 
@@ -54,7 +54,7 @@ const ali = {
 
 <table>
 <tr>
-<td width="40px" align="center">🍔</td>
+<td width="40px" align="center">🍽️</td> <td> <strong><a href="https://aliashraftamim.com/projects/eat-homeplates-chef-hub">Eat HomePlates &amp; Chef Hub</a></strong> — iOS + Android<br/> Two-sided marketplace for home-cooked food — Eat HomePlates for customers, Chef Hub for home chefs. Map-based kitchen discovery, pre-orders, order tracking, reviews and in-app chat.<br/> <code>NestJS</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Redis</code> <code>Stripe</code> <code>Socket.io</code> <code>FCM</code> </td> </tr> <tr> <td width="40px" align="center">🍔</td>
 <td>
 <strong><a href="https://apps.apple.com/jp/app/tasteup-app/id6751109669">TasteUp</a></strong> — iOS + Android · 🇩🇪 Germany<br/>
 Multi-vendor restaurant & subscription platform. Stripe + Mollie billing, real-time chat, Firebase FCM, location-based discovery.<br/>
@@ -85,15 +85,20 @@ Job tracking system with AI career assistant. OAuth 2.0, real-time push notifica
     <code>Express</code> <code>MongoDB</code> <code>Stripe</code> <code>Firebase FCM</code> <code>DigitalOcean</code> <code>AWS S3</code>
     
   </td></tr><tr>
-<td align="center">🔨</td>
+<td align="center">🚚</td> <td> <strong><a href="https://aliashraftamim.com/projects/ship-cheaper">Ship Cheaper</a></strong> — Google Play<br/> Peer-to-peer shipping platform — travelers carry parcels, senders pay for the space. Bidirectional shipment flow, Stripe payments and real-time chat.<br/> <code>Express</code> <code>MongoDB</code> <code>Prisma</code> <code>Stripe</code> <code>WebSocket</code> <code>FCM</code> <code>DigitalOcean</code> </td> </tr> <tr> <td align="center">🔨</td>
 <td>
 <strong>Also built — more apps shipping next</strong><br/>
-Moto Heart &nbsp;·&nbsp; Navigi &nbsp;·&nbsp; Ship Cheaper &nbsp;·&nbsp; Real Muslim Talk &nbsp;·&nbsp; Bush Buddy &nbsp;·&nbsp; Pawdex &nbsp;·&nbsp; Vouched Beauty &nbsp;·&nbsp; Heart Food
+Moto Heart &nbsp;·&nbsp; Real Muslim Talk &nbsp;·&nbsp; Bush Buddy &nbsp;·&nbsp; Pawdex &nbsp;·&nbsp; Vouched Beauty &nbsp;·&nbsp; Heart Food
 </td>
 </tr>
 </table>
 
 ---
+
+## 🌐 Live Websites
+<table> <tr> <td width="40px" align="center">🏋️</td> <td> <strong><a href="https://aliashraftamim.com/projects/kingdom-athletics-brotherhood">Kingdom Athletics &amp; Brotherhood</a></strong> — Web · Live<br/> Full-stack website for a faith-based Christian fitness club for boys ages 6–12 — mission, pillars, season enrollment and community events. Built solo, end to end.<br/> <code>Next.js</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Hostinger</code> </td> </tr> <tr> <td align="center">🎬</td> <td> <strong><a href="https://aliashraftamim.com/projects/apvid">APVID</a></strong> — Web · Live<br/> Central repository for AI video tools and creators — a click-ranked collection where makers list their tool free, no account needed. Built solo, end to end.<br/> <code>Next.js</code> <code>NestJS</code> <code>PostgreSQL</code> <code>HostPapa VPS</code> </td> </tr> </table>
+
+--- 
 
 ## 🤖 AI in Production
 
@@ -144,16 +149,21 @@ Moto Heart &nbsp;·&nbsp; Navigi &nbsp;·&nbsp; Ship Cheaper &nbsp;·&nbsp; Real
 
 ## 💼 Experience
 
-**🟢 Backend Engineer — SparkTech Agency** `Jan 2024 → Present`
+**🟢 Backend Engineer — SparkTech Agency** `Jan 2025 → Present`
 *Betopia Group · Mohakhali, Dhaka*
 
-- Architected & shipped backends for **12+ production applications** (5 apps live on App Store & Google Play) end-to-end
+- Architected & shipped backends for **14+ production applications** (6 apps live on App Store & Google Play, 2 live websites) end-to-end
 - Owned all critical decisions — DB schema, architecture, cloud infra
 - Solo-configured **AWS EC2, VPC, S3 · DigitalOcean · Nginx** on every deployment
 - Built **7+ Next.js admin panels** alongside full backend development
 - Integrated **Stripe, Mollie, Firebase FCM, OAuth 2.0** and real-time WebSocket chat
 
-**⚫ Web Developer → Team Leader — SM Technology** `Nov 2023 → Jun 2024`
+**⚪ Freelance & Self-Study — Between roles** `Jul 2024 → Dec 2024`
+- Six months of structured self-study — Next.js, TypeScript, PostgreSQL, Prisma and GraphQL, plus AWS, Linux and networking fundamentals
+
+
+
+ **⚫ Web Developer → Team Leader — SM Technology** `Nov 2023 → Jun 2024`
 *Betopia Group · Banasree, Dhaka*
 
 - Promoted to **Team Leader** after independently managing key projects
