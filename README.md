@@ -88,7 +88,7 @@ Job tracking system with AI career assistant. OAuth 2.0, real-time push notifica
 <td align="center">🚚</td> <td> <strong><a href="https://aliashraftamim.com/projects/ship-cheaper">Ship Cheaper</a></strong> — Google Play<br/> Peer-to-peer shipping platform — travelers carry parcels, senders pay for the space. Bidirectional shipment flow, Stripe payments and real-time chat.<br/> <code>Express</code> <code>MongoDB</code> <code>Prisma</code> <code>Stripe</code> <code>WebSocket</code> <code>FCM</code> <code>DigitalOcean</code> </td> </tr> <tr> <td align="center">🔨</td>
 <td>
 <strong>Also built — more apps shipping next</strong><br/>
-Moto Heart &nbsp;·&nbsp; Real Muslim Talk &nbsp;·&nbsp; Bush Buddy &nbsp;·&nbsp; Pawdex &nbsp;·&nbsp; Vouched Beauty &nbsp;·&nbsp; Heart Food
+Revora &nbsp;·&nbsp; Real Muslim Talk &nbsp;·&nbsp; Bush Buddy &nbsp;·&nbsp; Pawdex &nbsp;·&nbsp; Vouched Beauty &nbsp;·&nbsp; Heart Food
 </td>
 </tr>
 </table>
