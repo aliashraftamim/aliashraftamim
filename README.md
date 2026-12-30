@@ -43,6 +43,20 @@ const ali = {
 
 </div>
 
+
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"/></p>
+
+## 📈 GitHub in Numbers
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aliashraftamim&show_icons=true&bg_color=F4F1EA&title_color=111111&icon_color=65A30D&text_color=333333&border_color=111111&rank_icon=github" alt="GitHub stats"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=aliashraftamim&background=F4F1EA&border=111111&stroke=111111&ring=65A30D&fire=FF5C28&currStreakNum=111111&sideNums=111111&currStreakLabel=65A30D&sideLabels=333333&dates=55534D" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliashraftamim&layout=compact&bg_color=F4F1EA&title_color=111111&text_color=333333&border_color=111111" alt="Top languages"/>
+</p>
+
 ---
 
 ## 📱 Live on App Store & Google Play
@@ -116,6 +130,25 @@ Real AI features running in shipped products — not demos:
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![React Native (basic)](https://img.shields.io/badge/React_Native_(basic)-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
+
+---
+
+## 🏗️ How I Build Backends
+
+```mermaid
+flowchart LR
+    C[📱 Client Apps] --> G[API Gateway<br/>Auth · Rate Limit]
+    G --> A[NestJS / Node.js<br/>Business Logic]
+    A --> DB[(PostgreSQL<br/>MongoDB)]
+    A --> R[(Redis<br/>Cache · Queue)]
+    A --> AI[🤖 AI / RAG<br/>LLM Features]
+    A --> P[💳 Stripe · Mollie · PayPal]
+    A --> F[🔔 Firebase FCM<br/>WebSocket]
+    A --> D[🐳 Docker on AWS<br/>DigitalOcean · Nginx]
+```
+
+Architecture → database → infrastructure → deployment → **live**. One owner, end to end.
+
 ---
 
 ## 🌱 Currently Learning
@@ -123,6 +156,19 @@ Real AI features running in shipped products — not demos:
 - **Python AI/ML** — building toward production-grade AI systems
 - **System Design** — how large systems stay fast, reliable and scalable
 - **Software Architecture** — cleaner boundaries, better trade-offs
+
+
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"/></p>
+
+## 🐍 Watch My Contributions Get Eaten
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aliashraftamim/aliashraftamim/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aliashraftamim/aliashraftamim/output/github-contribution-grid-snake.svg"/>
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/aliashraftamim/aliashraftamim/output/github-contribution-grid-snake.svg"/>
+  </picture>
+</p>
 
 ---
 
