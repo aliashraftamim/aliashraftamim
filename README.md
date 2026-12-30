@@ -35,20 +35,7 @@ const ali = {
 
 ## 📊 At a Glance
 
-<table width="100%">
-  <tr>
-    <th align="center">🚀 Production Backends</th>
-    <th align="center">📱 Apps Live</th>
-    <th align="center">🖥️ Admin Panels</th>
-    <th align="center">🌐 Live Websites</th>
-  </tr>
-  <tr>
-    <td align="center"><b>14+</b></td>
-    <td align="center"><b>6</b></td>
-    <td align="center"><b>7+</b> Next.js</td>
-    <td align="center"><b>2</b></td>
-  </tr>
-</table>
+<p align="center"><img src="./assets/stats-strip.svg" alt="14+ production backends, 6 apps live, 7+ admin panels, 2 live websites" width="100%"/></p>
 
 
 ---
