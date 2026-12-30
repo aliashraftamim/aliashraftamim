@@ -49,12 +49,11 @@ const ali = {
 ## 📈 GitHub in Numbers
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aliashraftamim&show_icons=true&bg_color=F4F1EA&title_color=111111&icon_color=65A30D&text_color=333333&border_color=111111&rank_icon=github" alt="GitHub stats"/>
   <img height="170" src="https://streak-stats.demolab.com?user=aliashraftamim&background=F4F1EA&border=111111&stroke=111111&ring=65A30D&fire=FF5C28&currStreakNum=111111&sideNums=111111&currStreakLabel=65A30D&sideLabels=333333&dates=55534D" alt="GitHub streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliashraftamim&layout=compact&bg_color=F4F1EA&title_color=111111&text_color=333333&border_color=111111" alt="Top languages"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aliashraftamim&bg_color=F4F1EA&color=111111&line=65A30D&point=FF5C28&area=true&area_color=B8E62E&hide_border=false&border_color=111111&title_color=111111" alt="Contribution activity graph"/>
 </p>
 
 ---
