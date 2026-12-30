@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="540" viewBox="0 0 1600 540" role="img" aria-label="Backend architecture: client apps to API gateway to NestJS core to database, cache, AI, payments, realtime and deployment">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="1596" height="536" rx="24" fill="#F4F1EA" stroke="#111111" stroke-width="3"/>
+  <g font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+    <!-- connectors -->
+    <g fill="none" stroke="#111111" stroke-width="3">
+      <path d="M262 270 H322" marker-end="url(#arrow)"/>
+      <path d="M542 270 H592" marker-end="url(#arrow)"/>
+      <path d="M922 232 C 965 190, 960 96, 1002 72" marker-end="url(#arrow)"/>
+      <path d="M922 248 C 962 220, 962 168, 1002 150" marker-end="url(#arrow)"/>
+      <path d="M922 264 C 955 255, 960 240, 1002 228" marker-end="url(#arrow)"/>
+      <path d="M922 280 C 955 290, 960 300, 1002 306" marker-end="url(#arrow)"/>
+      <path d="M922 296 C 962 330, 962 368, 1002 384" marker-end="url(#arrow)"/>
+      <path d="M922 312 C 965 360, 960 440, 1002 462" marker-end="url(#arrow)"/>
+    </g>
+    <g fill="none" stroke="#65A30D" stroke-width="2.4" stroke-dasharray="3 12" opacity="0.85">
+      <path d="M262 282 H322"><animate attributeName="stroke-dashoffset" values="60;0" dur="2.4s" repeatCount="indefinite"/></path>
+      <path d="M542 282 H592"><animate attributeName="stroke-dashoffset" values="60;0" dur="2.4s" repeatCount="indefinite"/></path>
+      <path d="M922 276 C 955 262, 960 248, 1002 240"><animate attributeName="stroke-dashoffset" values="90;0" dur="2.8s" repeatCount="indefinite"/></path>
+    </g>
+    <circle r="8" fill="#FF5C28" stroke="#111111" stroke-width="2.5">
+      <animateMotion dur="4.5s" repeatCount="indefinite" path="M262 270 H592 C 760 270, 850 250, 1002 228"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="#B8E62E" stroke="#111111" stroke-width="2.5">
+      <animateMotion dur="4.5s" begin="-2.2s" repeatCount="indefinite" path="M262 270 H592 C 760 270, 850 250, 1002 228"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="4.5s" begin="-2.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- left boxes -->
+    <g>
+      <rect x="57" y="222" width="212" height="112" rx="18" fill="#111111"/>
+      <rect x="50" y="214" width="212" height="112" rx="18" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+      <text x="156" y="262" text-anchor="middle" font-size="27" font-weight="800" fill="#111111">Client Apps</text>
+      <text x="156" y="296" text-anchor="middle" font-size="18" fill="#55534D">iOS · Android · Web</text>
+    </g>
+    <g>
+      <rect x="337" y="222" width="212" height="112" rx="18" fill="#111111"/>
+      <rect x="330" y="214" width="212" height="112" rx="18" fill="#FF5C28" stroke="#111111" stroke-width="3"/>
+      <text x="436" y="262" text-anchor="middle" font-size="27" font-weight="800" fill="#111111">API Gateway</text>
+      <text x="436" y="296" text-anchor="middle" font-size="18" fill="#111111">Auth · Rate Limit</text>
+    </g>
+
+    <!-- core -->
+    <g>
+      <rect x="608" y="182" width="322" height="192" rx="22" fill="#111111"/>
+      <rect x="600" y="174" width="322" height="192" rx="22" fill="#B8E62E" stroke="#111111" stroke-width="3.5"/>
+      <text x="761" y="240" text-anchor="middle" font-size="38" font-weight="800" fill="#111111">NestJS / Node.js</text>
+      <text x="761" y="282" text-anchor="middle" font-size="21" font-weight="700" fill="#111111">Business Logic</text>
+      <text x="761" y="318" text-anchor="middle" font-size="19" fill="#2E3B12">RBAC · Queues · Validation</text>
+      <circle cx="761" cy="348" r="7" fill="#111111">
+        <animate attributeName="r" values="6;9;6" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- right boxes -->
+    <g font-size="25" font-weight="800" fill="#111111">
+      <g><rect x="1017" y="48" width="520" height="64" rx="16" fill="#111111"/><rect x="1010" y="40" width="520" height="64" rx="16" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><text x="1270" y="82" text-anchor="middle">PostgreSQL · MongoDB</text></g>
+      <g><rect x="1017" y="126" width="520" height="64" rx="16" fill="#111111"/><rect x="1010" y="118" width="520" height="64" rx="16" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><text x="1270" y="160" text-anchor="middle">Redis — Cache · Queue</text></g>
+      <g><rect x="1017" y="204" width="520" height="64" rx="16" fill="#111111"/><rect x="1010" y="196" width="520" height="64" rx="16" fill="#FF5C28" stroke="#111111" stroke-width="3"/><text x="1270" y="238" text-anchor="middle">AI / RAG · LLM Features</text></g>
+      <g><rect x="1017" y="282" width="520" height="64" rx="16" fill="#111111"/><rect x="1010" y="274" width="520" height="64" rx="16" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><text x="1270" y="316" text-anchor="middle">Stripe · Mollie · PayPal</text></g>
+      <g><rect x="1017" y="360" width="520" height="64" rx="16" fill="#111111"/><rect x="1010" y="352" width="520" height="64" rx="16" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><text x="1270" y="394" text-anchor="middle">Firebase FCM · WebSocket</text></g>
+      <g><rect x="1017" y="438" width="520" height="64" rx="16" fill="#111111"/><rect x="1010" y="430" width="520" height="64" rx="16" fill="#111111" stroke="#111111" stroke-width="3"/><text x="1270" y="472" text-anchor="middle" fill="#B8E62E">Docker · AWS · Nginx</text></g>
+    </g>
+  </g>
+</svg>
