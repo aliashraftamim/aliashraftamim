@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="56" viewBox="0 0 1600 56" role="img" aria-label="divider">
+  <defs>
+    <g id="unit">
+      <text x="0" y="40" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#FF5C28">*</text>
+      <circle cx="52" cy="28" r="7" fill="#B8E62E" stroke="#111111" stroke-width="2.5"/>
+      <rect x="78" y="21" width="14" height="14" fill="#111111" transform="rotate(45 85 28)"/>
+      <text x="112" y="40" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#111111">*</text>
+      <circle cx="164" cy="28" r="7" fill="#FF5C28" stroke="#111111" stroke-width="2.5"/>
+    </g>
+  </defs>
+  <line x1="0" y1="28" x2="1600" y2="28" stroke="#111111" stroke-opacity="0.18" stroke-width="2"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;-224 0" dur="7s" repeatCount="indefinite"/>
+    <use href="#unit" x="0"/><use href="#unit" x="224"/><use href="#unit" x="448"/><use href="#unit" x="672"/>
+    <use href="#unit" x="896"/><use href="#unit" x="1120"/><use href="#unit" x="1344"/><use href="#unit" x="1568"/>
+    <use href="#unit" x="1792"/>
+  </g>
+</svg>
