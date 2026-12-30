@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="176" viewBox="0 0 1600 176" role="img" aria-label="14+ production backends, 6 apps live, 7+ admin panels, 2 live websites">
+  <g font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+    <g>
+      <rect x="12" y="14" width="372" height="150" rx="20" fill="#111111"/>
+      <rect x="4" y="6" width="372" height="150" rx="20" fill="#B8E62E" stroke="#111111" stroke-width="3"/>
+      <text x="36" y="92" font-size="64" font-weight="800" fill="#111111">14+</text>
+      <text x="36" y="132" font-size="19" font-weight="800" letter-spacing="2" fill="#111111">PRODUCTION BACKENDS</text>
+    </g>
+    <g>
+      <rect x="412" y="14" width="372" height="150" rx="20" fill="#111111"/>
+      <rect x="404" y="6" width="372" height="150" rx="20" fill="#FF5C28" stroke="#111111" stroke-width="3"/>
+      <text x="436" y="92" font-size="64" font-weight="800" fill="#111111">6</text>
+      <text x="436" y="132" font-size="19" font-weight="800" letter-spacing="2" fill="#111111">APPS LIVE</text>
+    </g>
+    <g>
+      <rect x="812" y="14" width="372" height="150" rx="20" fill="#111111"/>
+      <rect x="804" y="6" width="372" height="150" rx="20" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+      <text x="836" y="92" font-size="64" font-weight="800" fill="#111111">7+</text>
+      <text x="836" y="132" font-size="19" font-weight="800" letter-spacing="2" fill="#111111">ADMIN PANELS</text>
+    </g>
+    <g>
+      <rect x="1212" y="14" width="372" height="150" rx="20" fill="#111111"/>
+      <rect x="1204" y="6" width="372" height="150" rx="20" fill="#111111" stroke="#111111" stroke-width="3"/>
+      <text x="1236" y="92" font-size="64" font-weight="800" fill="#B8E62E">2</text>
+      <text x="1236" y="132" font-size="19" font-weight="800" letter-spacing="2" fill="#F4F1EA">LIVE WEBSITES</text>
+    </g>
+  </g>
+</svg>
