@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://aliashraftamim.com"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://aliashraftamim.com"><img src="https://img.shields.io/badge/Portfolio-B8E62E?style=for-the-badge&logo=vercel&logoColor=111111" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/ali-ashraf-tamim/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://x.com/aliashraftamim"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://x.com/aliashraftamim"><img src="https://img.shields.io/badge/X-F4F1EA?style=for-the-badge&logo=x&logoColor=111111" alt="X"/></a>
   <a href="mailto:aliashraftamim.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=aliashraftamim&style=for-the-badge&color=65a30d&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
@@ -35,7 +35,12 @@ const ali = {
 
 ## 📊 At a Glance
 
-<p align="center"><img src="./assets/stats-strip.svg" alt="14+ production backends, 6 apps live, 7+ admin panels, 2 live websites" width="100%"/></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-strip-dark.svg"/>
+    <img src="./assets/stats-strip.svg" alt="14+ production backends, 6 apps live, 7+ admin panels, 2 live websites" width="100%"/>
+  </picture>
+</p>
 
 
 ---
@@ -43,7 +48,10 @@ const ali = {
 ## 📈 GitHub in Numbers
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=aliashraftamim&background=F4F1EA&border=111111&stroke=111111&ring=65A30D&fire=FF5C28&currStreakNum=111111&sideNums=111111&currStreakLabel=65A30D&sideLabels=333333&dates=55534D" alt="GitHub streak"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=aliashraftamim&background=0D1117&border=30363D&stroke=30363D&ring=B8E62E&fire=FF5C28&currStreakNum=F4F1EA&sideNums=F4F1EA&currStreakLabel=B8E62E&sideLabels=C9D1D9&dates=8B949E"/>
+    <img height="170" src="https://streak-stats.demolab.com?user=aliashraftamim&background=F4F1EA&border=111111&stroke=111111&ring=65A30D&fire=FF5C28&currStreakNum=111111&sideNums=111111&currStreakLabel=65A30D&sideLabels=333333&dates=55534D" alt="GitHub streak"/>
+  </picture>
 </p>
 
 
@@ -132,7 +140,12 @@ One owner, end to end — from the first schema to the production deploy.
 - **Software Architecture** — cleaner boundaries, better trade-offs
 
 
-<p align="center"><img src="./assets/divider.svg" alt="" width="100%"/></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"/>
+    <img src="./assets/divider.svg" alt="" width="100%"/>
+  </picture>
+</p>
 
 ## 🐍 Watch My Contributions Get Eaten
 
