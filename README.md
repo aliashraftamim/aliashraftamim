@@ -21,7 +21,7 @@ const ali = {
   role:       "Backend Engineer @ SparkTech Agency (Betopia Group)",
   location:   "Dhaka, Bangladesh",
   shipped:    "14+ production backends — 6 apps live on App Store & Google Play",
-  owns:       "full backend lifecycle: architecture → DB → infra → deployment",
+  owns:       "the full backend lifecycle, end to end",
   infra:      ["AWS", "DigitalOcean", "Docker", "Nginx"],
   integrates: ["Stripe", "Mollie", "PayPal", "Firebase FCM", "OAuth 2.0", "WebSocket"],
   learning:   ["Python AI/ML", "System Design", "Software Architecture"],
@@ -35,16 +35,23 @@ const ali = {
 
 ## 📊 At a Glance
 
-<div align="center">
+<table width="100%">
+  <tr>
+    <th align="center">🚀 Production Backends</th>
+    <th align="center">📱 Apps Live</th>
+    <th align="center">🖥️ Admin Panels</th>
+    <th align="center">🌐 Live Websites</th>
+  </tr>
+  <tr>
+    <td align="center"><b>14+</b></td>
+    <td align="center"><b>6</b></td>
+    <td align="center"><b>7+</b> Next.js</td>
+    <td align="center"><b>2</b></td>
+  </tr>
+</table>
 
-| 🚀 Production Backends | 📱 Apps Live | 🖥️ Admin Panels | 🌐 Live Websites |
-|:---:|:---:|:---:|:---:|
-| **14+** | **6** | **7+** Next.js | **2** |
 
-</div>
-
-
-<p align="center"><img src="./assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 📈 GitHub in Numbers
 
@@ -52,9 +59,6 @@ const ali = {
   <img height="170" src="https://streak-stats.demolab.com?user=aliashraftamim&background=F4F1EA&border=111111&stroke=111111&ring=65A30D&fire=FF5C28&currStreakNum=111111&sideNums=111111&currStreakLabel=65A30D&sideLabels=333333&dates=55534D" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aliashraftamim&bg_color=F4F1EA&color=111111&line=65A30D&point=FF5C28&area=true&area_color=B8E62E&hide_border=false&border_color=111111&title_color=111111" alt="Contribution activity graph"/>
-</p>
 
 ---
 
@@ -62,22 +66,16 @@ const ali = {
 
 | App | What it does |
 |---|---|
-| **Eat HomePlates & Chef Hub** | Home-chef food platform with ordering and chef management |
-| **[TasteUp](https://apps.apple.com/jp/app/tasteup-app/id6751109669)** | Multi-vendor restaurant & subscription platform — Stripe + Mollie billing, real-time chat, location-based discovery |
-| **Likidy** | Live consumer app shipped to the stores |
-| **[Kahf Basketball Academy](https://apps.apple.com/us/app/kahf-basketball/id6749220618)** | Skill-based LMS with video courses, in-app purchases and role-based auth |
+| **Eat HomePlates & Chef Hub** | Food platform connecting home chefs with customers — ordering, chef hub and admin |
+| **[TasteUp](https://apps.apple.com/app/tasteup-app/id6751109669)** | Multi-vendor restaurant & subscription platform — Stripe + Mollie billing, real-time chat, location-based discovery |
+| **Likidy** | Consumer app live on the App Store & Google Play |
+| **[Kahf Basketball Academy](https://apps.apple.com/us/app/kahf-basketball/id6749220618)** | Basketball training academy — skill-based courses, video lessons, in-app purchases, role-based auth for students and coaches |
 | **[EmployEEZone](https://play.google.com/store/apps/details?id=com.employeezone.app)** | Job tracking with an AI career assistant, OAuth 2.0 and real-time push |
-| **Ship Cheaper** | Shipping platform live for real users |
+| **Ship Cheaper** | Peer-to-peer delivery platform live for real users |
 
-**Live websites:** Kingdom Athletics & Brotherhood · APVID
+**2 live websites:** Kingdom Athletics & Brotherhood, and APVID
 
-<details>
-<summary><b>🚧 Shipping next</b></summary>
-<br/>
-
-Moto Heart · Real Muslim Talk · Bush Buddy · Pawdex · Vouched Beauty · Heart Food
-
-</details>
+**🚧 Shipping next:** Moto Heart · Real Muslim Talk · Bush Buddy · Pawdex · Vouched Beauty · Heart Food
 
 ---
 
@@ -123,7 +121,7 @@ Real AI features running in shipped products — not demos:
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
-**Frontend (when the product needs it)**
+**Frontend & Mobile**
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -134,26 +132,16 @@ Real AI features running in shipped products — not demos:
 
 ## 🏗️ How I Build Backends
 
-```mermaid
-flowchart LR
-    C[📱 Client Apps] --> G[API Gateway<br/>Auth · Rate Limit]
-    G --> A[NestJS / Node.js<br/>Business Logic]
-    A --> DB[(PostgreSQL<br/>MongoDB)]
-    A --> R[(Redis<br/>Cache · Queue)]
-    A --> AI[🤖 AI / RAG<br/>LLM Features]
-    A --> P[💳 Stripe · Mollie · PayPal]
-    A --> F[🔔 Firebase FCM<br/>WebSocket]
-    A --> D[🐳 Docker on AWS<br/>DigitalOcean · Nginx]
-```
+<p align="center"><img src="./assets/architecture.svg" alt="Backend architecture diagram" width="100%"/></p>
 
-Architecture → database → infrastructure → deployment → **live**. One owner, end to end.
+One owner, end to end — from the first schema to the production deploy.
 
 ---
 
 ## 🌱 Currently Learning
 
-- **Python AI/ML** — building toward production-grade AI systems
-- **System Design** — how large systems stay fast, reliable and scalable
+- **Python AI/ML** — LLM applications, RAG pipelines and agents in production
+- **System Design** — distributed systems, caching, queues and scale (ByteByteGo track)
 - **Software Architecture** — cleaner boundaries, better trade-offs
 
 
@@ -178,5 +166,6 @@ I'm open to **remote backend / full-stack roles** where shipping real systems ma
 - 🌐 Portfolio: **[aliashraftamim.com](https://aliashraftamim.com)**
 - 💼 LinkedIn: **[in/ali-ashraf-tamim](https://www.linkedin.com/in/ali-ashraf-tamim/)**
 - ✉️ Email: **aliashraftamim.dev@gmail.com**
+- 🧩 LeetCode: **[leetcode.com/aliashraftamim](https://leetcode.com/aliashraftamim/)**
 
 <p align="center"><i>Architecture → Database → Infrastructure → Deployment → Live.</i></p>
